@@ -3,19 +3,19 @@
   "generated_from": "https://github.com/users/djacobfi/contributions",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   },
-  "total": 194,
-  "active_days": 153,
+  "total": 195,
+  "active_days": 154,
   "busiest_day": {
     "date": "2026-04-13",
     "count": 12,
     "level": 4
   },
   "current_streak": {
-    "length": 10,
+    "length": 11,
     "start": "2026-12-15",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "longest_streak": {
     "length": 90,
@@ -35,7 +35,7 @@
     "2026-09": 30,
     "2026-10": 31,
     "2026-11": 29,
-    "2026-12": 23
+    "2026-12": 24
   },
   "days": [
     {
@@ -1885,6 +1885,11 @@
     },
     {
       "date": "2026-12-25",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-26",
       "count": 0,
       "level": 0
     }
